@@ -1,0 +1,14 @@
+{
+  "name": "caption-pair",
+  "version": "0.2.0",
+  "description": "Compare SRT subtitle timings offline in Node.js or a browser",
+  "license": "MIT",
+  "repository": "github:macbookvn/caption-pair",
+  "keywords": ["srt", "subtitles", "translation", "accessibility"],
+  "type": "commonjs",
+  "main": "pair.js",
+  "bin": { "caption-pair": "./cli.js" },
+  "files": ["pair.js", "cli.js", "index.html", "review.js"],
+  "scripts": { "test": "node --test test.js test-cli.js" },
+  "engines": { "node": ">=20" }
+}
